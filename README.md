@@ -6,7 +6,7 @@ I'm building my skills in machine learning and large language models through han
 
 **[Adaptive-It-Assistant — PyTorch](https://github.com/aldoud1799/adaptive-it-assistant)**
 
-**[GPT From Scratch — PyTorch](https://github.com/aldoud1799/gpt-from-scratch)**
+**[Modular-GPT-From-Scratch — PyTorch]((https://github.com/aldoud1799/modular-gpt))**
 
 Building and training a small GPT-style language model from scratch, exploring:
 
